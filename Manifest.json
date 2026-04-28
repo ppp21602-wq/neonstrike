@@ -1,0 +1,17 @@
+{
+  "name": "Neon Strike Pro",
+  "short_name": "NeonStrike",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#020205",
+  "theme_color": "#00f2ff",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
